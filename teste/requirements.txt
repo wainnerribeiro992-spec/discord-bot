@@ -1,7 +1,3 @@
 discord.py
-diffusers
-transformers
-accelerate
-torch
-huggingface_hub
-nest_asyncio
+requests
+
